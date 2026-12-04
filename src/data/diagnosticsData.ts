@@ -1,3 +1,13 @@
+import heroDiagnosticsImg from '../assets/images/indian_hero_diagnostics_1795601541469.jpg';
+import centreReceptionImg from '../assets/images/indian_centre_reception_1795601539602.jpg';
+import bloodLabImg from '../assets/images/indian_blood_laboratory_1795601541930.jpg';
+import ultrasoundSuiteImg from '../assets/images/indian_ultrasound_suite_1795601543095.jpg';
+import digitalXrayImg from '../assets/images/indian_digital_xray_1795601545942.jpg';
+import ecgMonitoringImg from '../assets/images/indian_ecg_monitoring_1795601542748.jpg';
+import tmtCardiacImg from '../assets/images/indian_tmt_cardiac_1795601545139.jpg';
+import doctorConsultationImg from '../assets/images/indian_doctor_consultation_1795601547073.jpg';
+import patientCareImg from '../assets/images/indian_patient_care_1795601548284.jpg';
+
 export interface DiagnosticTestItem {
   name: string;
   category: string;
@@ -84,15 +94,15 @@ export interface ArticleItem {
 }
 
 export const IMAGES = {
-  heroDiagnostics: '/src/assets/images/indian_hero_diagnostics_1795601541469.jpg',
-  centreReception: '/src/assets/images/indian_centre_reception_1795601539602.jpg',
-  bloodLab: '/src/assets/images/indian_blood_laboratory_1795601541930.jpg',
-  ultrasoundSuite: '/src/assets/images/indian_ultrasound_suite_1795601543095.jpg',
-  digitalXray: '/src/assets/images/indian_digital_xray_1795601545942.jpg',
-  ecgMonitoring: '/src/assets/images/indian_ecg_monitoring_1795601542748.jpg',
-  tmtCardiac: '/src/assets/images/indian_tmt_cardiac_1795601545139.jpg',
-  doctorConsultation: '/src/assets/images/indian_doctor_consultation_1795601547073.jpg',
-  patientCare: '/src/assets/images/indian_patient_care_1795601548284.jpg',
+  heroDiagnostics: heroDiagnosticsImg,
+  centreReception: centreReceptionImg,
+  bloodLab: bloodLabImg,
+  ultrasoundSuite: ultrasoundSuiteImg,
+  digitalXray: digitalXrayImg,
+  ecgMonitoring: ecgMonitoringImg,
+  tmtCardiac: tmtCardiacImg,
+  doctorConsultation: doctorConsultationImg,
+  patientCare: patientCareImg,
 } as const;
 
 export const CENTRE_INFO = {
