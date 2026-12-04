@@ -1,0 +1,6 @@
+{
+  "name": "Pranava Diagnostics",
+  "description": "Modern clinical editorial diagnostics centre in Bengaluru offering blood labs, ultrasound, digital X-ray, ECG, TMT, preventive health packages in Indian Rupees, and specialist consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson: #BC102A;
+  --color-crimson-deep: #7B091B;
+  --color-crimson-dark: #4F0612;
+  --color-coral: #F85163;
+  --color-soft-coral: #FF876F;
+  --color-medical-gold: #BCB166;
+  --color-clinical-bg: #F5F5F5;
+  --color-clinical-ink: #1D191A;
+  --color-clinical-muted: #5C5556;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-clinical-ink);
+    background-color: var(--color-clinical-bg);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #BC102A;
+  }
+
+  :focus-visible {
+    outline: 2px solid #BC102A;
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
